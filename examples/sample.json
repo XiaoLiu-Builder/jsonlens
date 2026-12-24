@@ -1,0 +1,9 @@
+{
+  "database": {
+    "host": "db.internal",
+    "connections": [
+      { "port": 5432, "active": true }
+    ]
+  },
+  "feature_flags": { "beta": false }
+}
